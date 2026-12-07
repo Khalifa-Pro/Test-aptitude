@@ -7,11 +7,11 @@
  * ne doit apparaître ailleurs (composants, pages).
  */
 @theme {
-  --color-brand-50: #eef4fb;
-  --color-brand-100: #d6e4f4;
-  --color-brand-500: #2f6db5;
-  --color-brand-600: #265a96;
-  --color-brand-900: #14304f;
+  --color-brand-50: #241B14; /* | Texte | `#241B14` | Texte courant | */
+  --color-brand-100: #C8A24A; /* | Accent | `#C8A24A` | Bouton d'appel à l'action sur fond sombre | */
+  --color-brand-500: #7A4B2A; /* | Principale | `#7A4B2A` | Boutons, liens, titres forts | */
+  --color-brand-600: #E8D9C3; /* | Secondaire | `#E8D9C3` | Fonds de sections, bordures | */
+  --color-brand-900: #FBF7F0; /* | Fond | `#FBF7F0` | Fond des pages | */
 
   --color-accent: #d99a1e;
   --color-ink: #1c2530;
