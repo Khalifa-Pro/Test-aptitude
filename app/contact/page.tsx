@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Contact" };
 
 export default function ContactPage() {
   return (
-    <Container className="py-14">
+    <Container className="py-14 bg-brand-900">
       <h1 className="text-3xl font-bold text-brand-900">Contact</h1>
       <h1 className="mt-2 text-xl text-muted">Parlons de votre projet</h1>
 
