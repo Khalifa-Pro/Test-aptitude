@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/*
+ * PALETTE DU CLIENT
+ * Toutes les couleurs du site passent par ces variables.
+ * Remplacez les valeurs par la palette du client : aucun code couleur
+ * ne doit apparaître ailleurs (composants, pages).
+ */
+@theme {
+  --color-brand-50: #eef4fb;
+  --color-brand-100: #d6e4f4;
+  --color-brand-500: #2f6db5;
+  --color-brand-600: #265a96;
+  --color-brand-900: #14304f;
+
+  --color-accent: #d99a1e;
+  --color-ink: #1c2530;
+  --color-surface: #ffffff;
+  --color-muted: #4d5966;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+}
